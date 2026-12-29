@@ -1,3 +1,5 @@
+Last updated: 2026-12-02
+
 # مكتبة saml2 للغة APL
 
 مصادقة SAML. كلمات عربية للغة APL تلف حزمة Python الحقيقية `saml2`.
